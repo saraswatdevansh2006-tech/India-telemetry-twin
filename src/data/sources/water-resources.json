@@ -1,0 +1,158 @@
+{
+  "uttarakhand": {
+    "stateId": "uttarakhand",
+    "reservoirs": [
+      {
+        "name": "Tehri Dam",
+        "capacity": 3540,
+        "currentLevel": 2680,
+        "percentage": 75.7
+      },
+      {
+        "name": "Koteshwar Dam",
+        "capacity": 85,
+        "currentLevel": 72,
+        "percentage": 84.7
+      },
+      {
+        "name": "Srinagar Dam",
+        "capacity": 34,
+        "currentLevel": 28,
+        "percentage": 82.4
+      }
+    ],
+    "groundwaterDepth": 8.5,
+    "groundwaterTrend": "stable",
+    "annualRainfall": 1550,
+    "waterDemand": 12.5,
+    "waterAvailability": 18.2,
+    "droughtProbability": 15
+  },
+  "delhi": {
+    "stateId": "delhi",
+    "reservoirs": [
+      {
+        "name": "Wazirabad Barrage",
+        "capacity": 25,
+        "currentLevel": 18,
+        "percentage": 72
+      },
+      {
+        "name": "Okhla Barrage",
+        "capacity": 12,
+        "currentLevel": 9,
+        "percentage": 75
+      }
+    ],
+    "groundwaterDepth": 25.3,
+    "groundwaterTrend": "critical",
+    "annualRainfall": 797,
+    "waterDemand": 5.2,
+    "waterAvailability": 3.8,
+    "droughtProbability": 35
+  },
+  "uttarPradesh": {
+    "stateId": "uttarPradesh",
+    "reservoirs": [
+      {
+        "name": "Rihand Dam",
+        "capacity": 10600,
+        "currentLevel": 7420,
+        "percentage": 70
+      },
+      {
+        "name": "Matatila Dam",
+        "capacity": 883,
+        "currentLevel": 654,
+        "percentage": 74.1
+      },
+      {
+        "name": "Govind Ballabh Pant Sagar",
+        "capacity": 9340,
+        "currentLevel": 6985,
+        "percentage": 74.8
+      }
+    ],
+    "groundwaterDepth": 12.8,
+    "groundwaterTrend": "declining",
+    "annualRainfall": 990,
+    "waterDemand": 85.5,
+    "waterAvailability": 72.3,
+    "droughtProbability": 28
+  },
+  "bihar": {
+    "stateId": "bihar",
+    "reservoirs": [
+      {
+        "name": "Kosi Barrage",
+        "capacity": 540,
+        "currentLevel": 392,
+        "percentage": 72.6
+      },
+      {
+        "name": "Gandak Barrage",
+        "capacity": 380,
+        "currentLevel": 298,
+        "percentage": 78.4
+      }
+    ],
+    "groundwaterDepth": 6.2,
+    "groundwaterTrend": "stable",
+    "annualRainfall": 1205,
+    "waterDemand": 42,
+    "waterAvailability": 48.5,
+    "droughtProbability": 22
+  },
+  "haryana": {
+    "stateId": "haryana",
+    "reservoirs": [
+      {
+        "name": "Hathnikund Barrage",
+        "capacity": 220,
+        "currentLevel": 148,
+        "percentage": 67.3
+      },
+      {
+        "name": "Ottu Barrage",
+        "capacity": 85,
+        "currentLevel": 52,
+        "percentage": 61.2
+      }
+    ],
+    "groundwaterDepth": 22.4,
+    "groundwaterTrend": "critical",
+    "annualRainfall": 545,
+    "waterDemand": 18.5,
+    "waterAvailability": 12.8,
+    "droughtProbability": 42
+  },
+  "punjab": {
+    "stateId": "punjab",
+    "reservoirs": [
+      {
+        "name": "Bhakra Dam",
+        "capacity": 9340,
+        "currentLevel": 6538,
+        "percentage": 70
+      },
+      {
+        "name": "Pong Dam",
+        "capacity": 8570,
+        "currentLevel": 5999,
+        "percentage": 70
+      },
+      {
+        "name": "Ranjit Sagar Dam",
+        "capacity": 3280,
+        "currentLevel": 2460,
+        "percentage": 75
+      }
+    ],
+    "groundwaterDepth": 18.7,
+    "groundwaterTrend": "critical",
+    "annualRainfall": 648,
+    "waterDemand": 45.2,
+    "waterAvailability": 35.6,
+    "droughtProbability": 32
+  }
+}

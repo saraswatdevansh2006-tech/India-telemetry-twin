@@ -1,27 +1,180 @@
+@import "leaflet/dist/leaflet.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #0a0e27;
+  --foreground: #f8fafc;
+  --card-bg: rgba(10, 14, 39, 0.6);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --glow-blue: rgba(59, 130, 246, 0.4);
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background-image: 
+    radial-gradient(at 10% 10%, rgba(30, 27, 75, 0.4) 0px, transparent 50%),
+    radial-gradient(at 90% 90%, rgba(15, 23, 42, 0.5) 0px, transparent 50%),
+    radial-gradient(at 50% 50%, rgba(17, 24, 39, 0.3) 0px, transparent 50%);
+  background-attachment: fixed;
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+/* Glassmorphism Card Style */
+.glass-panel {
+  background: rgba(13, 18, 48, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel:hover {
+  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(59, 130, 246, 0.08);
+}
+
+/* Glowing text and objects */
+.glow-text-blue {
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+.glow-border-blue {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.25);
+}
+
+/* Leaflet Dark Theme Overrides */
+.leaflet-container {
+  background: #0d1230 !important;
+  font-family: inherit;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.leaflet-tile-container {
+  /* Dynamic invert & hue-rotate filter to turn OpenStreetMap dark/blueish */
+  filter: invert(100%) hue-rotate(190deg) brightness(85%) contrast(110%);
+}
+
+.leaflet-bar {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: none !important;
+  background: rgba(13, 18, 48, 0.9) !important;
+}
+
+.leaflet-bar a {
+  background: transparent !important;
+  color: #94a3b8 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  transition: all 0.2s;
+}
+
+.leaflet-bar a:hover {
+  color: #3b82f6 !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background: rgba(13, 18, 48, 0.95) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(8px) !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5) !important;
+  border-radius: 0.5rem !important;
+}
+
+.leaflet-popup-tip {
+  background: rgba(13, 18, 48, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e27;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.5);
+}
+
+/* Custom animations */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.35);
+    opacity: 0;
   }
+  50% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.5s cubic-bezier(0.215, 0.610, 0.355, 1) infinite;
+}
+
+/* Wave Animation for water level indicators */
+@keyframes wave-move {
+  0% {
+    transform: translate(-50%, -70%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -70%) rotate(360deg);
+  }
+}
+
+.animate-wave {
+  animation: wave-move 10s linear infinite;
+}
+
+/* Leaflet DivIcon reset for glowing pin */
+.custom-glowing-icon,
+.leaflet-div-icon {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Tooltip styling overrides for dark theme */
+.state-label-tooltip,
+.hex-tooltip,
+.leaflet-tooltip {
+  background: rgba(13, 18, 48, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(6px) !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+}
+
+.leaflet-tooltip-top:before {
+  border-top-color: rgba(13, 18, 48, 0.95) !important;
+}
+.leaflet-tooltip-bottom:before {
+  border-bottom-color: rgba(13, 18, 48, 0.95) !important;
+}
+.leaflet-tooltip-left:before {
+  border-left-color: rgba(13, 18, 48, 0.95) !important;
+}
+.leaflet-tooltip-right:before {
+  border-right-color: rgba(13, 18, 48, 0.95) !important;
 }

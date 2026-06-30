@@ -1,0 +1,32 @@
+{
+  "uttarakhand": {
+    "lat": 30.07,
+    "lng": 79.02,
+    "zoom": 7
+  },
+  "delhi": {
+    "lat": 28.64,
+    "lng": 77.22,
+    "zoom": 10
+  },
+  "uttarPradesh": {
+    "lat": 27.18,
+    "lng": 80.25,
+    "zoom": 6
+  },
+  "bihar": {
+    "lat": 25.62,
+    "lng": 85.9,
+    "zoom": 7
+  },
+  "haryana": {
+    "lat": 29.06,
+    "lng": 76.09,
+    "zoom": 7
+  },
+  "punjab": {
+    "lat": 31.15,
+    "lng": 75.34,
+    "zoom": 7
+  }
+}

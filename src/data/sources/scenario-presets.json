@@ -1,0 +1,67 @@
+{
+  "baseline": {
+    "name": "Current Baseline",
+    "description": "No changes from current conditions",
+    "scenarioGradient": ["#64748b", "#475569"],
+    "params": {
+      "rainfallChange": 0,
+      "temperatureChange": 0,
+      "forestCoverChange": 0,
+      "urbanizationRate": 0,
+      "populationGrowth": 0,
+      "industrialEmissions": 0
+    }
+  },
+  "worstCase": {
+    "name": "Worst Case 2050",
+    "description": "High emissions, rapid urbanization, deforestation",
+    "scenarioGradient": ["#ef4444", "#dc2626"],
+    "params": {
+      "rainfallChange": 15,
+      "temperatureChange": 3.5,
+      "forestCoverChange": -30,
+      "urbanizationRate": 25,
+      "populationGrowth": 20,
+      "industrialEmissions": 40
+    }
+  },
+  "bestCase": {
+    "name": "Green Future",
+    "description": "Sustainability focus, reforestation, clean energy",
+    "scenarioGradient": ["#10b981", "#059669"],
+    "params": {
+      "rainfallChange": 5,
+      "temperatureChange": 1,
+      "forestCoverChange": 15,
+      "urbanizationRate": 5,
+      "populationGrowth": 8,
+      "industrialEmissions": -25
+    }
+  },
+  "extremeMonsoon": {
+    "name": "Extreme Monsoon",
+    "description": "Heavy monsoon with 40% more rainfall",
+    "scenarioGradient": ["#3b82f6", "#2563eb"],
+    "params": {
+      "rainfallChange": 40,
+      "temperatureChange": 1.5,
+      "forestCoverChange": -10,
+      "urbanizationRate": 10,
+      "populationGrowth": 5,
+      "industrialEmissions": 10
+    }
+  },
+  "severeHeatwave": {
+    "name": "Severe Heatwave",
+    "description": "Extreme heat with +4°C warming",
+    "scenarioGradient": ["#f97316", "#ea580c"],
+    "params": {
+      "rainfallChange": -20,
+      "temperatureChange": 4,
+      "forestCoverChange": -15,
+      "urbanizationRate": 15,
+      "populationGrowth": 10,
+      "industrialEmissions": 30
+    }
+  }
+}

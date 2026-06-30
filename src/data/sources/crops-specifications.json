@@ -1,0 +1,116 @@
+[
+  {
+    "id": "rice",
+    "name": "Rice (Paddy)",
+    "icon": "🌾",
+    "season": "kharif",
+    "sowingMonths": "Jun-Jul",
+    "harvestMonths": "Oct-Nov",
+    "waterRequirement": 1200,
+    "optimalTemp": {
+      "min": 22,
+      "max": 32
+    },
+    "optimalRainfall": {
+      "min": 150,
+      "max": 300
+    },
+    "soilType": "Alluvial, Clay",
+    "growingDays": 120
+  },
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "icon": "🌿",
+    "season": "rabi",
+    "sowingMonths": "Oct-Nov",
+    "harvestMonths": "Mar-Apr",
+    "waterRequirement": 450,
+    "optimalTemp": {
+      "min": 10,
+      "max": 25
+    },
+    "optimalRainfall": {
+      "min": 25,
+      "max": 75
+    },
+    "soilType": "Loamy, Clay Loam",
+    "growingDays": 150
+  },
+  {
+    "id": "sugarcane",
+    "name": "Sugarcane",
+    "icon": "🎋",
+    "season": "kharif",
+    "sowingMonths": "Feb-Mar",
+    "harvestMonths": "Jan-Mar (next year)",
+    "waterRequirement": 2000,
+    "optimalTemp": {
+      "min": 20,
+      "max": 35
+    },
+    "optimalRainfall": {
+      "min": 100,
+      "max": 200
+    },
+    "soilType": "Deep Loamy, Alluvial",
+    "growingDays": 365
+  },
+  {
+    "id": "maize",
+    "name": "Maize (Corn)",
+    "icon": "🌽",
+    "season": "kharif",
+    "sowingMonths": "Jun-Jul",
+    "harvestMonths": "Sep-Oct",
+    "waterRequirement": 500,
+    "optimalTemp": {
+      "min": 21,
+      "max": 30
+    },
+    "optimalRainfall": {
+      "min": 80,
+      "max": 200
+    },
+    "soilType": "Loamy, Sandy Loam",
+    "growingDays": 100
+  },
+  {
+    "id": "cotton",
+    "name": "Cotton",
+    "icon": "☁️",
+    "season": "kharif",
+    "sowingMonths": "Apr-May",
+    "harvestMonths": "Oct-Dec",
+    "waterRequirement": 700,
+    "optimalTemp": {
+      "min": 21,
+      "max": 35
+    },
+    "optimalRainfall": {
+      "min": 60,
+      "max": 120
+    },
+    "soilType": "Black Cotton, Alluvial",
+    "growingDays": 180
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard",
+    "icon": "🌻",
+    "season": "rabi",
+    "sowingMonths": "Oct-Nov",
+    "harvestMonths": "Feb-Mar",
+    "waterRequirement": 250,
+    "optimalTemp": {
+      "min": 10,
+      "max": 25
+    },
+    "optimalRainfall": {
+      "min": 20,
+      "max": 50
+    },
+    "soilType": "Sandy Loam, Loamy",
+    "growingDays": 120
+  }
+]
