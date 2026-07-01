@@ -6,22 +6,17 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ShieldAlert, Activity, ArrowRight, BarChart3, Database } from "lucide-react";
 
-// Dynamically import the 3D globe to avoid SSR compilation errors from Three.js
-const Globe3D = dynamic(() => import("@/components/Globe3D"), {
-  ssr: false,
-  loading: () => (
-    <div className="flex flex-col items-center justify-center w-[500px] h-[500px]">
-      <div className="w-16 h-16 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin mb-4" />
-      <p className="text-slate-400 font-medium text-sm tracking-widest animate-pulse">
-        CALIBRATING DIGITAL TWIN GLOBE...
-      </p>
-    </div>
-  ),
-});
+// Static 3D Globe representation loaded locally
 
 export default function LandingPage() {
   return (
-    <div className="relative min-h-screen bg-[#0a0e27] overflow-hidden flex flex-col justify-between">
+    <div 
+      className="relative min-h-screen bg-[#0a0e27] overflow-hidden flex flex-col justify-between bg-cover bg-no-repeat"
+      style={{ 
+        backgroundImage: "linear-gradient(to right, rgba(10, 14, 39, 0.95) 25%, rgba(10, 14, 39, 0.5) 60%, rgba(10, 14, 39, 0.25) 100%), url('/hero-background.png')",
+        backgroundPosition: "center bottom"
+      }}
+    >
       {/* Cinematic Top Nav */}
       <header className="w-full max-w-7xl mx-auto px-6 py-6 flex items-center justify-between z-10">
         <div className="flex items-center gap-3">
@@ -127,17 +122,8 @@ export default function LandingPage() {
           </motion.div>
         </div>
 
-        {/* Right Side: Dynamic Globe View */}
-        <div className="lg:col-span-6 flex items-center justify-center min-h-[400px] lg:min-h-[500px]">
-          <motion.div
-            initial={{ scale: 0.8, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ delay: 0.2, duration: 0.8 }}
-            className="w-full flex justify-center"
-          >
-            <Globe3D />
-          </motion.div>
-        </div>
+        {/* Right Side: Spacer to let the background globe shine through */}
+        <div className="lg:col-span-6 min-h-[300px] lg:min-h-[500px] flex items-center justify-center pointer-events-none" />
       </main>
 
       {/* Footer / Info tickers */}
